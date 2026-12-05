@@ -24,5 +24,14 @@ int main(){
 	}
 	
 	
+	result = num2 > num1;
+	
+	if(!result){
+		cout<<"Fizz";
+	}else{
+		cout<<"Buzz";
+	}
+	
+	
 	
 }
